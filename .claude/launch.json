@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "new-portfolio", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "3100", "--directory", "C:/Users/Zulfa/OneDrive/Desktop/ZulFadli-Portfolio/out"], "port": 3100 }
+  ]
+}

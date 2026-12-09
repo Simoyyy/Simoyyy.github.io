@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  background: #0b0713;
+  color: #e9e4f5;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: #a855f7; color: white; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0b0713; }
+::-webkit-scrollbar-thumb { background: #581c87; border-radius: 8px; }
+
+@layer components {
+  .glass {
+    @apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-300 via-brand-500 to-fuchsia-400 bg-clip-text text-transparent;
+  }
+  .section { @apply mx-auto w-full max-w-6xl px-5 py-24 sm:px-8; }
+  .section-title { @apply text-3xl font-bold tracking-tight sm:text-4xl; }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-brand-400/30 bg-brand-500/10 px-3 py-1 text-xs font-medium text-brand-200;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-300;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-lg shadow-brand-600/30 hover:-translate-y-0.5 hover:bg-brand-500 hover:shadow-brand-500/50;
+  }
+  .btn-ghost {
+    @apply btn border border-white/15 text-white hover:-translate-y-0.5 hover:border-brand-400 hover:bg-white/5;
+  }
+}
+
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.reveal-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .animate-float, .animate-spin360 { animation: none; }
+}
