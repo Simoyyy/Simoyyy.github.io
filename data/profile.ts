@@ -44,7 +44,11 @@ export const educationList: Education[] = [
     programme: "Bachelor of Software Engineering with Honours",
     detail: "Faculty of Computer Science and Information Technology",
     period: "Oct 2022 – Nov 2026",
-    points: ["CGPA 3.22", "Dean's List (one semester)"],
+    points: [
+      "CGPA 3.22",
+      "Dean's List (one semester)",
+      "Coursework: Data Structure and Algorithms, Object Oriented Software Engineering, Database Concept and Design, Operating Systems, Communication and Computer Network, Web Application Development, Software Testing, Software Security Engineering",
+    ],
   },
   {
     school: "Selangor Matriculation College",
@@ -65,7 +69,7 @@ export const educationList: Education[] = [
 export type SkillGroup = { name: string; learning?: boolean; items: string[] };
 
 export const skillGroups: SkillGroup[] = [
-  { name: "Development", items: ["Flutter", "Dart", "Firebase", "Firestore", "SQL", "Gemini AI", "Google Maps Platform", "Agile", "Debugging"] },
+  { name: "Development", items: ["Flutter", "Dart", "Firebase", "Firestore", "SQL", "PHP", "Gemini AI", "Google Maps Platform", "Agile", "Debugging"] },
   { name: "Tools", items: ["Git & GitHub", "Visual Studio Code", "Figma", "Microsoft Office / Excel"] },
   { name: "IT Support", items: ["Troubleshooting", "Equipment setup", "Windows", "On-site support"] },
   { name: "Data & Research", items: ["Survey design", "Data collection", "Data analysis", "Reporting"] },
