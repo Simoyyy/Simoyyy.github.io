@@ -74,7 +74,7 @@ export const skillGroups: SkillGroup[] = [
   { name: "IT Support", items: ["Troubleshooting", "Equipment setup", "Windows", "On-site support"] },
   { name: "Data & Research", items: ["Survey design", "Data collection", "Data analysis", "Reporting"] },
   { name: "Soft skills", items: ["Problem-solving", "Teamwork", "Communication", "Working under pressure", "Adaptability"] },
-  { name: "Currently learning", learning: true, items: ["Networking (Cisco)", "PC hardware", "Microsoft 365 admin", "CCTV basics"] },
+  { name: "Currently learning", learning: true, items: ["Networking (Cisco)"] },
 ];
 
 export type Project = {
@@ -159,4 +159,4 @@ export const certificates: Certificate[] = [
 ];
 
 // Shown as a roadmap so viewers see what you're working towards.
-export const inProgress = ["Cisco IT Essentials", "Cisco Networking Basics", "Microsoft 365 Fundamentals (MS-900)"];
+export const inProgress = ["Cisco Networking Basics"];
